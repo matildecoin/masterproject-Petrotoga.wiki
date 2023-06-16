@@ -12,7 +12,7 @@ Functional annotation of gene sets of interest (core, specific) was done by RPS-
 
 The list of amino acid sequences was created by filtering a proteome file for only the genes of interest identified with the help of the "gene_presence_absence.csv" table, output from Roary.
 
-The results of the RPS-BLAST were then parsed to identify the COG domain with the best hit for each protein, to discard as "non-significant" all the hits with an e-value greater than 0.01, and to assign a category to each significant hit based on the most recent COG domain list. ->[script]()
+The results of the RPS-BLAST were then parsed to identify the COG domain with the best hit for each protein, to discard as "non-significant" all the hits with an e-value greater than 0.01, and to assign a category to each significant hit based on the most recent COG domain list. ->[script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/Pangenome/functional_categories.py)
 
 Pathways were predicted with GhostKoala, the result pathway page was copied in a file for each genome and summarized in a .csv file. ->[script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/Pangenome/pathways_parsing.py)
 
@@ -25,6 +25,7 @@ Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff fil
 ## Sinteny of core genes
 
 The representation of synteny between core genes in the genomes was done in Python 3 with the package [pygenomeviz](https://moshi4.github.io/pyGenomeViz/).
+->[script to make gene links]()
 
 ## Marker genes identification
 
