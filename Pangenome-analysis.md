@@ -12,9 +12,13 @@ Functional annotation of gene sets of interest (core, specific) was done by RPS-
 
 The list of amino acid sequences was created by filtering a proteome file for only the genes of interest identified with the help of the "gene_presence_absence.csv" table, output from Roary.
 
-The results of the RPS-BLAST were then parsed to identify the COG domain with the best hit for each protein, to discard as "non-significant" all the hits with an e-value greater than 0.01 and to assign a category to each significant hit based on the most recent COG domain list. 
+The results of the RPS-BLAST were then parsed to identify the COG domain with the best hit for each protein, to discard as "non-significant" all the hits with an e-value greater than 0.01, and to assign a category to each significant hit based on the most recent COG domain list. 
 
 ## Superpangenome
 
+For analysis of specific core-genomes, we constructed a superpangenome by applying the pangenome analysis on the core genome of the _Petrotoga_ genus and the group of _Geotoga/Oceanotoga/Tepiditoga_. 
+
+Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff file for each core genome filtering the core genes from the proteome file of the organism used as the reference from each pangenome.
 
 ## Marker genes identification
+
