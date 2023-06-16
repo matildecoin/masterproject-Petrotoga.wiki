@@ -25,7 +25,7 @@ Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff fil
 ## Sinteny of core genes
 
 The representation of synteny between core genes in the genomes was done in Python 3 with the package [pygenomeviz](https://moshi4.github.io/pyGenomeViz/).
-->[script to make gene links]()
+->[script to make gene links](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/Pangenome/Synteny/make_links.py)
 
 ## Marker genes identification
 
