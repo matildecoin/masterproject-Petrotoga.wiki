@@ -20,6 +20,9 @@ For analysis of specific core-genomes, we constructed a superpangenome by applyi
 
 Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff file for each core genome filtering the core genes from the proteome file of the organism used as the reference from each pangenome.
 
+##Sinteny of core genes
+The representation of synteny between core genes in the genomes was done in Python 3 with the package [pygenomeviz](https://moshi4.github.io/pyGenomeViz/).
+
 ## Marker genes identification
 
 To identify potential gene markers of the genus _Petrotoga_, I performed a BLASTP search (protein query against protein database) of the _Petrotoga_ core proteome against the RefSeq non-redundant database excluding protein sequences of _Petrotoga spp_.
