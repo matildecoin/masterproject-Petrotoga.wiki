@@ -25,7 +25,7 @@ POCP=(P(AfoundinB) + P(BfoundinA))/(P(A) + P(B))
 
 Where P represents a CDS and A and B are two species.
 
-For each protein p(A) of A, I increased the count P(AfoundinB) if in the protein alignment results (with p(A) as the query) the best hit of B was satisfying the criteria of >50% coverage, >50% identity, and <10E-5 e-value. 
+For each protein p(A) of A, I increased the count P(AfoundinB) if in the protein alignment results (with p(A) as the query) the best hit of B was satisfying the criteria of >50% coverage, >50% identity, and <10E-5 e-value. [script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/pcos.py)
 
 
 ### Inflection point
