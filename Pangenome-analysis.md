@@ -1,6 +1,6 @@
 The pangenome was created with Roary on the base of the GFF files of predicted CDS with the following command:
 
-`roary  -e -n -r -i 50 -v -cd 100 -f <out-directory> <gff directory>/*.gff`
+`$ roary  -e -n -r -i 50 -v -cd 100 -f <out-directory> <gff directory>/*.gff`
 
 ## Functional annotation
 
@@ -24,7 +24,7 @@ Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff fil
 
 To identify potential gene markers of the genus _Petrotoga_, I performed a BLASTP search (protein query against protein database) of the _Petrotoga_ core proteome against the RefSeq non-redundant database excluding protein sequences of _Petrotoga spp_.
 
-`blastp -query core.faa -db nr/nr  -negative_taxids 28236 -max_target_seqs 1 -out blastp_core.xml -outfmt 5`
+`$ blastp -query core.faa -db nr/nr  -negative_taxids 28236 -max_target_seqs 1 -out blastp_core.xml -outfmt 5`
 
 The results were filtered in order to find the proteins of the _Petrotoga_ core-proteome that had either no hits or hits with a sequence identity lower than 30% 
 
