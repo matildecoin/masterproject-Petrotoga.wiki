@@ -1,4 +1,4 @@
-My master thesis is titled "Comparative genomic analysis of _Petrotoga_, extremophile bacteria isolated in petrol reservoirs" and is based on the results of the project that I carried out as part of an internship at the Mediterranean Institute of Oceanography in Marseille under the direction of Dr. Fabrice Armougom. 
+My master thesis is titled "Comparative genomic analysis of _Petrotoga_, extremophile bacteria isolated in petrol reservoirs" and is based on the results of the project that I carried out as part of an internship at the Mediterranean Institute of Oceanography in Marseille (MIO) under the direction of Dr. Fabrice Armougom. 
 
 This repository contains a description of the steps taken and the scripts used in the project.
 
