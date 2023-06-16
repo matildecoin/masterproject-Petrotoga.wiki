@@ -25,12 +25,12 @@ POCP=(P(AfoundinB) + P(BfoundinA))/(P(A) + P(B))
 
 Where P represents a CDS and A and B are two species.
 
-For each protein p(A) of A, I increased the count P(AfoundinB) if in the protein alignment results (with p(A) as the query) the best hit of B was satisfying the criteria of >50% coverage, >50% identity, and <10E-5 e-value. [script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/pcos.py)
+For each protein p(A) of A, I increased the count P(AfoundinB) if in the protein alignment results (with p(A) as the query) the best hit of B was satisfying the criteria of >50% coverage, >50% identity, and <10E-5 e-value. ->[script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/GenusBoundaries/pcos.py)
 
 
 ### Inflection point
 
 First, the ANIg and AF values were calculated for each specie relative to the reference specie _P. miotherma_. Those values were calculated with the MiSI method that took as input the list of the predicted genes (.ffn) to which the 16S sequences have been eliminated.[7]
 
-To establish the soft genus boundary, I modeled a fourth-order polynomial function on the ANI/AF data points and identified the inflection point.
+To establish the soft genus boundary, I modeled a fourth-order polynomial function on the ANI/AF data points and identified the inflection point. ->[script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/GenusBoundaries/inflectionpoint.R)
 
