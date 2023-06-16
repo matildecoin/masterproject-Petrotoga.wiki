@@ -18,7 +18,7 @@ The results of the RPS-BLAST were then parsed to identify the COG domain with th
 
 For analysis of specific core-genomes, we constructed a superpangenome by applying the pangenome analysis on the core genome of the _Petrotoga_ genus and the group of _Geotoga/Oceanotoga/Tepiditoga_. 
 
-Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff file for each core genome filtering the core genes from the proteome file of the organism used as the reference from each pangenome. [scripts](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/supergenomegff.py)
+Since Roary takes as input a proteome in format.gff3, I reconstructed a .gff file for each core genome filtering the core genes from the proteome file of the organism used as the reference from each pangenome. -> [scripts](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/Pangenome/supergenomegff.py)
 
 ## Sinteny of core genes
 
@@ -30,5 +30,5 @@ To identify potential gene markers of the genus _Petrotoga_, I performed a BLAST
 
 `$ blastp -query core.faa -db nr/nr  -negative_taxids 28236 -max_target_seqs 1 -out blastp_core.xml -outfmt 5`
 
-The results were filtered in order to find the proteins of the _Petrotoga_ core-proteome that had either no hits or hits with a sequence identity lower than 30% 
+The results were filtered in order to find the proteins of the _Petrotoga_ core-proteome that had either no hits or hits with a sequence identity lower than 30%. ->[script]
 
