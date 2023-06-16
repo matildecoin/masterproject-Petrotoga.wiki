@@ -1,4 +1,4 @@
-[1]
+[1] Scott McGinnis and Thomas L. Madden. “BLAST: at the core of a powerful and diverse set of sequence analysis tools”. In: Nucleic Acids Research 32.Web Server issue (July 2004), W20–W25. issn: 0305-1048. doi: 10.1093/nar/gkh435. url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC441573/ (visited on 04/13/2023
 
 [2]
 
