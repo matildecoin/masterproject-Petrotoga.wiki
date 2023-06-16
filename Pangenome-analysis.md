@@ -14,6 +14,8 @@ The list of amino acid sequences was created by filtering a proteome file for on
 
 The results of the RPS-BLAST were then parsed to identify the COG domain with the best hit for each protein, to discard as "non-significant" all the hits with an e-value greater than 0.01, and to assign a category to each significant hit based on the most recent COG domain list. 
 
+Pathways were predicted with GhostKoala, the result pathway page was copied in a file for each genome and summarized in a .csv file. ->[script](https://github.com/matildecoin/masterproject-Petrotoga/blob/main/Pangenome/pathways_parsing.py)
+
 ## Superpangenome
 
 For analysis of specific core-genomes, we constructed a superpangenome by applying the pangenome analysis on the core genome of the _Petrotoga_ genus and the group of _Geotoga/Oceanotoga/Tepiditoga_. 
